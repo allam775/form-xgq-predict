@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-11-25T17:38:32.142753+00:00",
+  "created_at_utc": "2026-12-03T08:18:48.132711+00:00",
   "scope": "zero-cost bounded source samples; private XGQ inputs unchanged",
   "production_modified": false,
   "all_live_sources_unrestricted": false,
@@ -407,20 +407,20 @@
       "source_authorization": "owner reports prior private XGQ consent",
       "bulk_scope_not_assumed": true,
       "raw_provider_bytes_written": 0,
-      "listings_with_configured_team": 68,
-      "total_shot_events_with_individual_xg": 78,
+      "listings_with_configured_team": 75,
+      "total_shot_events_with_individual_xg": 123,
       "detail_diagnostic_status_counts": {
-        "missing_competition_identity": 3,
-        "no_chart_events": 3
+        "missing_competition_identity": 5,
+        "no_chart_events": 1
       },
       "matches_inspected": 6,
       "observed_score_field_kinds": {
-        "float": 3,
-        "missing": 3
+        "float": 5,
+        "missing": 1
       },
-      "games_with_competition_display_name": 3,
+      "games_with_competition_display_name": 5,
       "games_with_competition_catalog_match": 0,
-      "games_with_readable_final_score": 3,
+      "games_with_readable_final_score": 5,
       "observed_home_score_nested_fields": [],
       "observed_away_score_nested_fields": [],
       "observed_root_competition_item_fields": [
@@ -446,6 +446,7 @@
         "name",
         "nameForURL",
         "popularityRank",
+        "shortName",
         "sportId",
         "totalGames"
       ],
