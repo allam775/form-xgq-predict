@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-12-03T08:18:48.132711+00:00",
+  "created_at_utc": "2026-12-09T21:45:31.263322+00:00",
   "scope": "zero-cost bounded source samples; private XGQ inputs unchanged",
   "production_modified": false,
   "all_live_sources_unrestricted": false,
@@ -407,8 +407,8 @@
       "source_authorization": "owner reports prior private XGQ consent",
       "bulk_scope_not_assumed": true,
       "raw_provider_bytes_written": 0,
-      "listings_with_configured_team": 75,
-      "total_shot_events_with_individual_xg": 123,
+      "listings_with_configured_team": 80,
+      "total_shot_events_with_individual_xg": 171,
       "detail_diagnostic_status_counts": {
         "missing_competition_identity": 5,
         "no_chart_events": 1
